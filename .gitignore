@@ -1,0 +1,23 @@
+# Large binaries and database directories
+jdk.zip
+pgdata/
+temp-jdk/
+
+# Maven build output
+backend/target/
+target/
+
+# Node dependencies and build output
+frontend/node_modules/
+node_modules/
+frontend/dist/
+dist/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
